@@ -1,0 +1,14 @@
+C:\Users\JOHANNA\Desktop\proyectos C#\TRY\GESTION DE NOTAS\bin\Debug\GESTION DE NOTAS.exe.config
+C:\Users\JOHANNA\Desktop\proyectos C#\TRY\GESTION DE NOTAS\bin\Debug\GESTION DE NOTAS.exe
+C:\Users\JOHANNA\Desktop\proyectos C#\TRY\GESTION DE NOTAS\bin\Debug\GESTION DE NOTAS.pdb
+C:\Users\JOHANNA\Desktop\proyectos C#\TRY\GESTION DE NOTAS\obj\Debug\GESTION DE NOTAS.csproj.AssemblyReference.cache
+C:\Users\JOHANNA\Desktop\proyectos C#\TRY\GESTION DE NOTAS\obj\Debug\GESTION DE NOTAS.csproj.CoreCompileInputs.cache
+C:\Users\JOHANNA\Desktop\proyectos C#\TRY\GESTION DE NOTAS\obj\Debug\GESTION DE NOTAS.exe
+C:\Users\JOHANNA\Desktop\proyectos C#\TRY\GESTION DE NOTAS\obj\Debug\GESTION DE NOTAS.pdb
+C:\Users\JOHANNA\Desktop\proyectos C#\GESTION DE NOTAS\bin\Debug\GESTION DE NOTAS.exe.config
+C:\Users\JOHANNA\Desktop\proyectos C#\GESTION DE NOTAS\bin\Debug\GESTION DE NOTAS.exe
+C:\Users\JOHANNA\Desktop\proyectos C#\GESTION DE NOTAS\bin\Debug\GESTION DE NOTAS.pdb
+C:\Users\JOHANNA\Desktop\proyectos C#\GESTION DE NOTAS\obj\Debug\GESTION DE NOTAS.csproj.AssemblyReference.cache
+C:\Users\JOHANNA\Desktop\proyectos C#\GESTION DE NOTAS\obj\Debug\GESTION DE NOTAS.csproj.CoreCompileInputs.cache
+C:\Users\JOHANNA\Desktop\proyectos C#\GESTION DE NOTAS\obj\Debug\GESTION DE NOTAS.exe
+C:\Users\JOHANNA\Desktop\proyectos C#\GESTION DE NOTAS\obj\Debug\GESTION DE NOTAS.pdb
